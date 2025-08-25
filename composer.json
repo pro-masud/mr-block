@@ -1,0 +1,22 @@
+{
+    "name": "pc/mr-blocks",
+    "description": "A custom Gb Addons plugin boilerplate for WordPress.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Promasud\\MrBlocks\\": "includes/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Masud Rana"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+    }
+}

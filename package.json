@@ -1,0 +1,41 @@
+{
+  "name": "mr-blocks",
+  "version": "1.0.0",
+  "description": "A custom Gb Addons plugin boilerplate for WordPress.",
+  "main": "index.js",
+  	"engines": {
+		"node": ">=20.0.0",
+		"npm": ">=9.0.0"
+	},
+  "scripts": {
+    "start:block": "wp-scripts start --webpack-src-dir=./blocks/src --output-path=blocks/build",
+		"build:block": "wp-scripts build --webpack-src-dir=./blocks/src --output-path=blocks/build"
+  },
+  "keywords": [
+    "wordpress-plugin"
+  ],
+  "repository": {
+		"type": "git",
+		"url": "https://github.com/your-repo-url"
+	},
+  "author": {
+    "name": "Masud Rana",
+    "email": "promasudbd@gmail.com"
+  },
+  "license": "GPL-2.0-only",
+  	"browserslist": [
+		"last 2 version",
+		">0.2%"
+	],
+  "devDependencies": {
+    "@wordpress/scripts": "^30.22.0",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^7.0.2",
+    "mini-css-extract-plugin": "^2.9.4",
+    "postcss-loader": "^8.1.1",
+    "sass": "^1.90.0",
+    "sass-loader": "^16.0.5",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1"
+  }
+}
